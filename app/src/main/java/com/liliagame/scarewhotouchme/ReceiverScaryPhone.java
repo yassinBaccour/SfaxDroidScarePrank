@@ -3,9 +3,8 @@ package com.liliagame.scarewhotouchme;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
-import android.util.Log;
 
-public class Receiver extends BroadcastReceiver
+public class ReceiverScaryPhone extends BroadcastReceiver
 {
   public static boolean wasScreenOn = true;
 
@@ -13,7 +12,7 @@ public class Receiver extends BroadcastReceiver
   {
         if (paramIntent.getAction().equals("android.intent.action.USER_PRESENT"))
         {
-          if(ActiveScreenLocker.isRunning == false)
+            if (!ActiveScreenLocker.isRunning)
           {
           ActiveScreenLocker.isRunning = true;
           Intent localIntent = new Intent(paramContext.getApplicationContext(), ActiveScreenLocker.class);

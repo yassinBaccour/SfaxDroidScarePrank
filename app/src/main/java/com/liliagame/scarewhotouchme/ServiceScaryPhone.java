@@ -6,7 +6,7 @@ import android.content.IntentFilter;
 import android.os.Binder;
 import android.os.IBinder;
 
-public class ServiceL extends Service
+public class ServiceScaryPhone extends Service
 {
   public IBinder onBind(Intent paramIntent)
   {
@@ -23,7 +23,7 @@ public class ServiceL extends Service
     IntentFilter localIntentFilter = new IntentFilter("android.intent.action.SCREEN_ON");
     localIntentFilter.addAction("android.intent.action.SCREEN_OFF");
     localIntentFilter.addAction("android.intent.action.USER_PRESENT");
-    registerReceiver(new Receiver(), localIntentFilter);
+    registerReceiver(new ReceiverScaryPhone(), localIntentFilter);
     return super.onStartCommand(paramIntent, paramInt1, paramInt2);
   }
 
@@ -33,9 +33,9 @@ public class ServiceL extends Service
     {
     }
 
-    ServiceL getService()
+    ServiceScaryPhone getService()
     {
-      return ServiceL.this;
+      return ServiceScaryPhone.this;
     }
   }
 }
