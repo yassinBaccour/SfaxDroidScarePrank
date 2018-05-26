@@ -117,10 +117,10 @@ category#android.intent.category.LAUNCHER
 ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:48:17-77
 	android:name
 		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:48:27-74
-service#com.liliagame.scarewhotouchme.ServiceL
+service#com.liliagame.scarewhotouchme.ServiceScaryPhone
 ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:52:9-56:19
 	android:name
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:52:18-71
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:52:18-80
 activity#com.liliagame.scarewhotouchme.ActiveScreenLocker
 ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:58:9-85
 	android:name

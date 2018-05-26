@@ -51,7 +51,7 @@
             </intent-filter>
         </activity>
 
-        <service android:name="com.liliagame.scarewhotouchme.ServiceL" >
+        <service android:name="com.liliagame.scarewhotouchme.ServiceScaryPhone" >
             <intent-filter>
                 <action android:name="android.intent.action.BOOT_COMPLETED" />
             </intent-filter>
