@@ -31,29 +31,33 @@ public final class R {
   public static final class id {
     public static final int action_settings=0x7f040000;
     public static final int btnAction=0x7f040001;
-    public static final int exit=0x7f040002;
-    public static final int imageView=0x7f040003;
-    public static final int imageView1=0x7f040004;
-    public static final int imageView2=0x7f040005;
-    public static final int imageView3=0x7f040006;
-    public static final int imageViewScary=0x7f040007;
-    public static final int imgb=0x7f040008;
-    public static final int imm=0x7f040009;
-    public static final int ln=0x7f04000a;
-    public static final int myAdView=0x7f04000b;
-    public static final int myAdView1=0x7f04000c;
-    public static final int start=0x7f04000d;
-    public static final int stop=0x7f04000e;
-    public static final int textView=0x7f04000f;
-    public static final int textView1=0x7f040010;
-    public static final int textView2=0x7f040011;
-    public static final int textView3=0x7f040012;
-    public static final int title=0x7f040013;
-    public static final int tlayout=0x7f040014;
+    public static final int buttonPrivacyPolicy=0x7f040002;
+    public static final int button_next=0x7f040003;
+    public static final int exit=0x7f040004;
+    public static final int imageView=0x7f040005;
+    public static final int imageView1=0x7f040006;
+    public static final int imageView2=0x7f040007;
+    public static final int imageView3=0x7f040008;
+    public static final int imageViewScary=0x7f040009;
+    public static final int imgb=0x7f04000a;
+    public static final int imm=0x7f04000b;
+    public static final int ln=0x7f04000c;
+    public static final int myAdView=0x7f04000d;
+    public static final int myAdView1=0x7f04000e;
+    public static final int start=0x7f04000f;
+    public static final int stop=0x7f040010;
+    public static final int textView=0x7f040011;
+    public static final int textView1=0x7f040012;
+    public static final int textView2=0x7f040013;
+    public static final int textView3=0x7f040014;
+    public static final int textView6=0x7f040015;
+    public static final int title=0x7f040016;
+    public static final int tlayout=0x7f040017;
   }
   public static final class layout {
     public static final int main_activity=0x7f050000;
     public static final int scary_screen=0x7f050001;
+    public static final int tuto_activity=0x7f050002;
   }
   public static final class raw {
     public static final int deusiemeson=0x7f060000;
@@ -69,17 +73,28 @@ public final class R {
     public static final int afterTxt=0x7f070007;
     public static final int app_name=0x7f070008;
     public static final int choisePersonnage=0x7f070009;
-    public static final int hello_world=0x7f07000a;
-    public static final int infoprotection=0x7f07000b;
-    public static final int message2=0x7f07000c;
-    public static final int scarymetxt=0x7f07000d;
-    public static final int txtrate1=0x7f07000e;
-    public static final int txtrate2=0x7f07000f;
-    public static final int txtrate3=0x7f070010;
-    public static final int txtrate4=0x7f070011;
-    public static final int txtrate5=0x7f070012;
-    public static final int txtrate6=0x7f070013;
-    public static final int txtrate7=0x7f070014;
+    public static final int go_to_next=0x7f07000a;
+    public static final int hello_world=0x7f07000b;
+    public static final int infoprotection=0x7f07000c;
+    public static final int message2=0x7f07000d;
+    public static final int privacy_btn=0x7f07000e;
+    public static final int privacy_next=0x7f07000f;
+    public static final int scarymetxt=0x7f070010;
+    public static final int txtrate1=0x7f070011;
+    public static final int txtrate2=0x7f070012;
+    public static final int txtrate3=0x7f070013;
+    public static final int txtrate4=0x7f070014;
+    public static final int txtrate5=0x7f070015;
+    public static final int txtrate6=0x7f070016;
+    public static final int txtrate7=0x7f070017;
+    public static final int use1=0x7f070018;
+    public static final int use2=0x7f070019;
+    public static final int use3=0x7f07001a;
+    public static final int use4=0x7f07001b;
+    public static final int use5=0x7f07001c;
+    public static final int use6=0x7f07001d;
+    public static final int use7=0x7f07001e;
+    public static final int warranty=0x7f07001f;
   }
   public static final class style {
     public static final int AppBaseTheme=0x7f080000;

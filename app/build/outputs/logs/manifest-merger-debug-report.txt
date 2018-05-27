@@ -8,120 +8,126 @@ INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scar
 INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:2:1-61:12
 INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:2:1-61:12
 	package
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:3:5-44
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:4:5-44
 		INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml
 		INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml
 	android:versionName
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:5:5-30
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:6:5-30
 		INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml
 		INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:3:5-51
 	xmlns:android
 		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:2:11-69
 	android:versionCode
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:4:5-28
-		INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml
-		INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml
-uses-sdk
-ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:7:5-9:41
-INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:7:5-9:41
-INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:7:5-9:41
-INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:7:5-9:41
-INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:7:5-9:41
-	android:targetSdkVersion
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:9:9-38
-		INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml
-		INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml
-	android:minSdkVersion
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:8:9-35
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:5:5-28
 		INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml
 		INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml
 uses-permission#android.permission.VIBRATE
-ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:11:5-66
+ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:8:5-66
 	android:name
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:11:22-63
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:8:22-63
 uses-permission#android.permission.INTERNET
-ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:12:5-67
+ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:9:5-67
 	android:name
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:12:22-64
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:9:22-64
 uses-permission#android.permission.ACCESS_NETWORK_STATE
-ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:13:5-79
+ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:10:5-79
 	android:name
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:13:22-76
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:10:22-76
 uses-permission#android.permission.ACCESS_WIFI_STATE
-ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:14:5-76
+ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:11:5-13:31
+	tools:node
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:13:9-28
 	android:name
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:14:22-73
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:12:9-60
 application
-ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:16:5-59:19
+ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:14:5-59:19
 	android:label
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:19:9-41
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:16:9-41
 	android:icon
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:18:9-45
-	android:allowBackup
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:17:9-35
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:15:9-45
 	android:theme
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:20:9-40
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:17:9-40
 activity#com.startapp.android.publish.ads.list3d.List3DActivity
-ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:21:9-23:52
+ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:18:9-20:52
 	android:theme
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:23:13-49
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:20:13-49
 	android:name
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:22:13-82
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:19:13-82
 activity#com.startapp.android.publish.adsCommon.activities.OverlayActivity
-ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:24:9-27:64
+ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:21:9-24:64
 	android:configChanges
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:26:13-74
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:23:13-74
 	android:theme
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:27:13-61
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:24:13-61
 	android:name
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:25:13-93
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:22:13-93
 activity#com.startapp.android.publish.adsCommon.activities.FullScreenActivity
-ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:28:9-31:52
+ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:25:9-28:52
 	android:configChanges
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:30:13-74
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:27:13-74
 	android:theme
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:31:13-49
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:28:13-49
 	android:name
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:29:13-96
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:26:13-96
 service#com.startapp.android.publish.common.metaData.PeriodicMetaDataService
-ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:33:9-104
+ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:30:9-104
 	android:name
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:33:18-101
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:30:18-101
 service#com.startapp.android.publish.common.metaData.InfoEventService
-ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:34:9-97
+ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:31:9-97
 	android:name
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:34:18-94
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:31:18-94
 receiver#com.startapp.android.publish.common.metaData.BootCompleteListener
-ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:36:9-40:20
+ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:33:9-37:20
 	android:name
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:36:19-99
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:33:19-99
 intent-filter#action:name:android.intent.action.BOOT_COMPLETED
-ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:37:13-39:29
+ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:34:13-36:29
 action#android.intent.action.BOOT_COMPLETED
-ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:38:17-79
+ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:35:17-79
 	android:name
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:38:25-76
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:35:25-76
 activity#com.liliagame.scarewhotouchme.MainActivity
-ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:42:9-50:20
+ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:39:9-43:20
 	android:label
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:44:13-45
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:41:13-45
 	android:name
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:43:13-70
-intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:45:13-49:29
-action#android.intent.action.MAIN
-ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:46:17-69
-	android:name
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:46:25-66
-category#android.intent.category.LAUNCHER
-ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:48:17-77
-	android:name
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:48:27-74
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:40:13-70
 service#com.liliagame.scarewhotouchme.ServiceScaryPhone
-ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:52:9-56:19
+ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:45:9-49:19
 	android:name
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:52:18-80
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:45:18-80
 activity#com.liliagame.scarewhotouchme.ActiveScreenLocker
-ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:58:9-85
+ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:51:9-85
 	android:name
-		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:58:19-82
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:51:19-82
+activity#com.liliagame.scarewhotouchme.TutoActivity
+ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:52:9-57:20
+	android:name
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:52:19-76
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:53:13-56:29
+action#android.intent.action.MAIN
+ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:54:17-69
+	android:name
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:54:25-66
+category#android.intent.category.LAUNCHER
+ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:55:17-77
+	android:name
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml:55:27-74
+uses-sdk
+INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml
+INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml
+INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml
+INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml
+		INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml
+		ADDED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml
+		INJECTED from D:\Yassin Cloud\Programmation\Code\Mama account\com.liliagame.scarewhotouchme\app\src\main\AndroidManifest.xml

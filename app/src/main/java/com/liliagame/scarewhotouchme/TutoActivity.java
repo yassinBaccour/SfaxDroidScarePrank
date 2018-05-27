@@ -8,6 +8,7 @@ import android.os.Bundle;
 import android.view.View;
 import android.widget.Toast;
 
+import com.startapp.android.publish.adsCommon.StartAppAd;
 import com.startapp.android.publish.adsCommon.StartAppSDK;
 
 /**
@@ -18,6 +19,7 @@ public class TutoActivity extends Activity {
 
     protected void onCreate(Bundle paramBundle) {
         super.onCreate(paramBundle);
+        setContentView(R.layout.tuto_activity);
         StartAppSDK.init(this, "203660837", true);
 
         findViewById(R.id.button_next).setOnClickListener(new View.OnClickListener() {
@@ -25,6 +27,7 @@ public class TutoActivity extends Activity {
             public void onClick(View v) {
                 Intent intent = new Intent(TutoActivity.this, MainActivity.class);
                 startActivity(intent);
+                StartAppAd.showAd(TutoActivity.this);
             }
         });
 
