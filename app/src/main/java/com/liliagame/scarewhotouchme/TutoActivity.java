@@ -17,6 +17,8 @@ import com.startapp.android.publish.adsCommon.StartAppSDK;
 
 public class TutoActivity extends Activity {
 
+    private static long back_pressed;
+
     protected void onCreate(Bundle paramBundle) {
         super.onCreate(paramBundle);
         setContentView(R.layout.tuto_activity);
@@ -48,5 +50,16 @@ public class TutoActivity extends Activity {
             Toast.makeText(this, "No application can handle this request. Please install a web browser or check your URL.", Toast.LENGTH_LONG).show();
             e.printStackTrace();
         }
+    }
+
+    @Override
+    public void onBackPressed() {
+        if (back_pressed + 2000 > System.currentTimeMillis())
+            super.onBackPressed();
+        else {
+            Toast.makeText(getBaseContext(), R.string.txtrate6,
+                    Toast.LENGTH_SHORT).show();
+        }
+        back_pressed = System.currentTimeMillis();
     }
 }

@@ -18,7 +18,6 @@ import android.widget.ImageView;
 import android.widget.Toast;
 
 public class MainActivity extends Activity {
-	private static long back_pressed;
 	private ImageView mScaryIm;
 
 	private void buildNotification() {
@@ -111,15 +110,6 @@ public class MainActivity extends Activity {
 		alertDialog.show();
 	}
 
-	@Override
-	public void onBackPressed() {
-		if (back_pressed + 2000 > System.currentTimeMillis())
-			super.onBackPressed();
-		else {
-			Toast.makeText(getBaseContext(), R.string.txtrate6,
-					Toast.LENGTH_SHORT).show();
-		}
-		back_pressed = System.currentTimeMillis();
-	}
+
 
 }
