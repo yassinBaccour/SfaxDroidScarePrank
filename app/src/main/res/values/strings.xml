@@ -30,5 +30,7 @@
     <string name="use5">Wait for someone open it</string>
     <string name="use6">The victim is scared</string>
     <string name="use7">Close Application</string>
-
+    <string name="privacy_btn">Privacy Policy</string>
+    <string name="go_to_next">Next</string>
+    <string name="warranty">never use the app on sensitive and elderly people</string>
 </resources>

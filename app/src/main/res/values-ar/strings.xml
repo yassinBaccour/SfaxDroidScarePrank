@@ -19,7 +19,17 @@
     <string name="txtrate6">اضغط مرتين على الزر للخروج</string>
     <string name="txtrate7">حول التطبيق</string> 
     <string name="scarymetxt">أخفني</string>
-      <string name="afterTitle">تم التفعيل</string>
+    <string name="afterTitle">تم التفعيل</string>
     <string name="afterTxt">الآن أغلق الشاشة وإنتظر من يفتح الجهاز </string>
-    
+
+    <string name="use1">How To Use</string>
+    <string name="use2">Activate Application</string>
+    <string name="use3">إغلق الجهاز</string>
+    <string name="use4">إتركه في مكان الضحية</string>
+    <string name="use5">إنتظر إلي أن تفتحه الضحية</string>
+    <string name="use6">The victim is scared</string>
+    <string name="use7">إغلق التطبيق</string>
+    <string name="privacy_btn">Privacy Policy</string>
+    <string name="privacy_next">Next</string>
+
 </resources>

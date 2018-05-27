@@ -66,6 +66,16 @@
             android:textSize="18sp"
             android:textStyle="bold" />
 
+        <TextView
+            android:id="@+id/textView6"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_marginTop="20dp"
+            android:gravity="center"
+            android:text="@string/warranty" />
+
     </LinearLayout>
 
     <Button
@@ -75,17 +85,17 @@
         android:layout_alignParentBottom="true"
         android:layout_margin="10dp"
         android:background="#89C4F4"
-        android:text="Next"
+        android:text="@string/go_to_next"
         android:textColor="@android:color/black" />
 
     <Button
-        android:id="@+id/button"
+        android:id="@+id/buttonPrivacyPolicy"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_above="@+id/button_next"
         android:layout_margin="10dp"
         android:background="#89C4F4"
-        android:text="Privacy Policy"
+        android:text="@string/privacy_btn"
         android:textColor="@android:color/black" />
 
 </RelativeLayout>
