@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="com.startapp:inapp-sdk-3.10.1">
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/inapp-sdk-3.10.1.aar/4cdd7c5be0214a04f473b2809122959c/jars/classes.jar!/" />
+      <root url="file://$USER_HOME$/.gradle/caches/transforms-1/files-1.1/inapp-sdk-3.10.1.aar/4cdd7c5be0214a04f473b2809122959c/res" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/com.startapp/inapp-sdk/3.10.1/2e132b78a891e34e2902ff987d4b3b74195583c4/inapp-sdk-3.10.1-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>
