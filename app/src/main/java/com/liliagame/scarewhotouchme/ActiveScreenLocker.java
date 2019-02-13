@@ -12,18 +12,18 @@ public class ActiveScreenLocker extends Activity {
 	public static boolean isRunning = false;
 	private Vibrator mVibrator;
 	private MediaPlayer mMediaPlayer;
-	private Boolean playing = Boolean.valueOf(false);
-	private ImageView mImgView;
+	private Boolean playing = Boolean.FALSE;
+
 	protected void onCreate(Bundle paramBundle) {
 		super.onCreate(paramBundle);
 		setContentView(R.layout.scary_screen);
-		mImgView = new ImageView(this);
-		mImgView = ((ImageView) findViewById(R.id.imm));
+		ImageView mImgView = new ImageView(this);
+		mImgView = findViewById(R.id.imm);
 		mImgView.setBackgroundResource(R.drawable.horror1);
 		getWindow().setWindowAnimations(1);
 		if (playing.booleanValue()) {
 			mMediaPlayer.stop();
-			playing = Boolean.valueOf(false);
+			playing = Boolean.FALSE;
 		}
 		mMediaPlayer = MediaPlayer.create(getApplicationContext(), R.raw.deusiemeson);
 		AudioManager localAudioManager = (AudioManager) getSystemService("audio");
@@ -31,7 +31,7 @@ public class ActiveScreenLocker extends Activity {
 				localAudioManager.getStreamMaxVolume(3), 0);
 		mMediaPlayer.setVolume(1.0F, 1.0F);
 		mMediaPlayer.start();
-		playing = Boolean.valueOf(true);
+		playing = Boolean.TRUE;
 		mVibrator = (Vibrator) getSystemService(Context.VIBRATOR_SERVICE);
 		if (mVibrator != null) {
 			mVibrator.vibrate(1000);

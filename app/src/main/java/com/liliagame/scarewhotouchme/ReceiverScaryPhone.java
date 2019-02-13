@@ -6,7 +6,6 @@ import android.content.Intent;
 
 public class ReceiverScaryPhone extends BroadcastReceiver
 {
-  public static boolean wasScreenOn = true;
 
   public void onReceive(Context paramContext, Intent paramIntent)
   {

@@ -26,16 +26,4 @@ public class ServiceScaryPhone extends Service
     registerReceiver(new ReceiverScaryPhone(), localIntentFilter);
     return super.onStartCommand(paramIntent, paramInt1, paramInt2);
   }
-
-  public class LocalBinder extends Binder
-  {
-    public LocalBinder()
-    {
-    }
-
-    ServiceScaryPhone getService()
-    {
-      return ServiceScaryPhone.this;
-    }
-  }
 }

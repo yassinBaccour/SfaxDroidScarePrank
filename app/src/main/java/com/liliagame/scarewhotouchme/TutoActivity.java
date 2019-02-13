@@ -25,7 +25,7 @@ public class TutoActivity extends Activity {
         super.onCreate(paramBundle);
         setContentView(R.layout.tuto_activity);
         MobileAds.initialize(this,
-                "ca-app-pub-6263632629106733~4067989099");
+                Constant.ADMOBID);
         loadAdNetwork();
         findViewById(R.id.button_next).setOnClickListener(new View.OnClickListener() {
             @Override
@@ -39,14 +39,14 @@ public class TutoActivity extends Activity {
         findViewById(R.id.buttonPrivacyPolicy).setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                openWebPage("https://www.iubenda.com/privacy-policy/8072173");
+                openWebPage(Constant.POLICY);
             }
         });
     }
 
     private void loadAdNetwork() {
         mInterstitialAd = new InterstitialAd(this);
-        mInterstitialAd.setAdUnitId("ca-app-pub-6263632629106733/6910716801");
+        mInterstitialAd.setAdUnitId(Constant.ADMOB_AD_UNIT_ID);
         mInterstitialAd.loadAd(new AdRequest.Builder().build());
     }
 
@@ -58,12 +58,9 @@ public class TutoActivity extends Activity {
 
     public void openWebPage(String url) {
         try {
-            Uri webpage = Uri.parse(url);
-            Intent myIntent = new Intent(Intent.ACTION_VIEW, webpage);
+            Intent myIntent = new Intent(Intent.ACTION_VIEW, Uri.parse(url));
             startActivity(myIntent);
-        } catch (ActivityNotFoundException e) {
-            Toast.makeText(this, "No application can handle this request. Please install a web browser or check your URL.", Toast.LENGTH_LONG).show();
-            e.printStackTrace();
+        } catch (ActivityNotFoundException ignored) {
         }
     }
 
