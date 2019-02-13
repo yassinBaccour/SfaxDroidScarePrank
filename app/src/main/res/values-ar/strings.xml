@@ -10,14 +10,13 @@
     <string name="NonTouch">حذاري, الحماية المخيفة    !!</string>
     <string name="choisePersonnage">إختر الصورة</string>
     <string name="message2"> الشخصية</string>
-    <string name="infoprotection">فعل الحماية ثم أغلق الجهاز ,من يفتح الجهاز سوف يخاف </string>    
+    <string name="infoprotection">فعل الحماية ثم أغلق الجهاز ,من يفتح الجهاز سوف يخاف </string>
     <string name="txtrate1">\n إذا أعجبك التطبيق الرجاء التقيم   \n </string>
     <string name="txtrate2"> تحميل اللعبة   </string>
-    <string name="txtrate3">ذكرني لاحق</string>
     <string name="txtrate4">لا تسألني مرة أخرى</string>
     <string name="txtrate5">تحميل اللعبة   </string>
     <string name="txtrate6">اضغط مرتين على الزر للخروج</string>
-    <string name="txtrate7">حول التطبيق</string> 
+    <string name="txtrate7">حول التطبيق</string>
     <string name="scarymetxt">أخفني</string>
     <string name="afterTitle">تم التفعيل</string>
     <string name="afterTxt">الآن أغلق الشاشة وإنتظر من يفتح الجهاز </string>
