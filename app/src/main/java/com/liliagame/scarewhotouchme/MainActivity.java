@@ -1,5 +1,6 @@
 package com.liliagame.scarewhotouchme;
 
+import android.Manifest;
 import android.app.Activity;
 import android.app.ActivityManager;
 import android.app.ActivityManager.RunningServiceInfo;
@@ -10,20 +11,21 @@ import android.app.PendingIntent;
 import android.content.Context;
 import android.content.DialogInterface;
 import android.content.Intent;
+import android.content.pm.PackageManager;
 import android.net.Uri;
+import android.os.Build;
 import android.os.Bundle;
+import android.provider.Settings;
 import android.util.Log;
 import android.view.View;
 import android.view.View.OnClickListener;
 import android.widget.ImageView;
+import android.widget.Toast;
 
-import com.google.android.gms.ads.AdRequest;
-import com.google.android.gms.ads.InterstitialAd;
 
 public class MainActivity extends Activity {
 
     private ImageView mScaryIm;
-    private InterstitialAd mInterstitialAd;
 
     protected void onCreate(Bundle paramBundle) {
         super.onCreate(paramBundle);
@@ -42,9 +44,19 @@ public class MainActivity extends Activity {
                             ServiceScaryPhone.class));
                     mScaryIm.setImageResource(R.drawable.off);
                 } else {
-                    startService(new Intent(getApplicationContext(),
-                            ServiceScaryPhone.class));
-                    startService(new Intent(getApplicationContext(),
+                    if (!Settings.canDrawOverlays(MainActivity.this)) {
+                        // Android 10+ only lets the app open the scary screen from the background with this permission.
+                        Toast.makeText(MainActivity.this, R.string.overlayPermission,
+                                Toast.LENGTH_LONG).show();
+                        startActivity(new Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION,
+                                Uri.parse("package:" + getPackageName())));
+                        return;
+                    }
+                    if (Build.VERSION.SDK_INT >= 33 && checkSelfPermission(
+                            Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) {
+                        requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, 1);
+                    }
+                    startForegroundService(new Intent(getApplicationContext(),
                             ServiceScaryPhone.class));
                     mScaryIm.setImageResource(R.drawable.on);
                     showDialog();
@@ -61,19 +73,6 @@ public class MainActivity extends Activity {
                 startActivity(intent);
             }
         });
-        loadAdNetwork();
-    }
-
-    private void loadAdNetwork() {
-        mInterstitialAd = new InterstitialAd(this);
-        mInterstitialAd.setAdUnitId(Constant.ADMOB_AD_UNIT_ID_TWO);
-        mInterstitialAd.loadAd(new AdRequest.Builder().build());
-    }
-
-    private void showAdNetwork() {
-        if (mInterstitialAd.isLoaded()) {
-            mInterstitialAd.show();
-        }
     }
 
     private boolean isMyServiceRunning(Class<?> serviceClass) {
@@ -98,7 +97,6 @@ public class MainActivity extends Activity {
                 new DialogInterface.OnClickListener() {
                     public void onClick(DialogInterface dialog, int id) {
                         dialog.cancel();
-                        showAdNetwork();
                     }
                 });
         AlertDialog alertDialog = builder.create();

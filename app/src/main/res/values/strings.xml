@@ -19,6 +19,7 @@
     <string name="txtrate6">Two Back to Exit the App</string>
     <string name="txtrate7">About Application</string>
     <string name="scarymetxt">Scary Game</string>
+    <string name="overlayPermission">Allow "Display over other apps" for this app, then tap the button again</string>
     <string name="afterTitle">Scary Prank is Active</string>
     <string name="afterTxt">Now lock your phone and Wait for a victim to touch him</string>
     <string name="use1">How To Use</string>

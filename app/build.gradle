@@ -1,12 +1,13 @@
 apply plugin: 'com.android.application'
 
 android {
-    compileSdkVersion 28
+    namespace 'com.liliagame.scarewhotouchme'
+    compileSdk 36
 
     defaultConfig {
         applicationId "com.liliagame.scarewhotouchme"
-        minSdkVersion 14
-        targetSdkVersion 26
+        minSdk 24
+        targetSdk 36
         versionCode 1
         versionName "1.0"
     }
@@ -20,6 +21,4 @@ android {
 }
 
 dependencies {
-    implementation 'com.android.support:appcompat-v7:28.0.0'
-    implementation 'com.google.android.gms:play-services-ads:17.2.1'
 }
