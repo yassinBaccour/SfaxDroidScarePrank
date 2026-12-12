@@ -4,20 +4,13 @@ import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
 
-public class ReceiverScaryPhone extends BroadcastReceiver
-{
+/** Shows the scary screen when the user unlocks the phone. */
+public class ReceiverScaryPhone extends BroadcastReceiver {
 
-  public void onReceive(Context paramContext, Intent paramIntent)
-  {
-        if (paramIntent.getAction().equals("android.intent.action.USER_PRESENT"))
-        {
-            if (!ActiveScreenLocker.isRunning)
-          {
-          ActiveScreenLocker.isRunning = true;
-          Intent localIntent = new Intent(paramContext.getApplicationContext(), ActiveScreenLocker.class);
-          localIntent.setFlags(268435456);
-          paramContext.getApplicationContext().startActivity(localIntent);
-          }
+    @Override
+    public void onReceive(Context context, Intent intent) {
+        if (Intent.ACTION_USER_PRESENT.equals(intent.getAction())) {
+            ActiveScreenLocker.show(context);
         }
-  }
+    }
 }
