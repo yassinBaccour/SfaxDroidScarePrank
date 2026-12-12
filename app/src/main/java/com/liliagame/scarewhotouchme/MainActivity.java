@@ -20,6 +20,7 @@ import android.util.Log;
 import android.view.View;
 import android.view.View.OnClickListener;
 import android.widget.ImageView;
+import android.widget.TextView;
 import android.widget.Toast;
 
 
@@ -31,18 +32,14 @@ public class MainActivity extends Activity {
         super.onCreate(paramBundle);
         setContentView(R.layout.main_activity);
         mScaryIm = findViewById(R.id.imageViewScary);
-        if (isMyServiceRunning(ServiceScaryPhone.class)) {
-            mScaryIm.setImageResource(R.drawable.on);
-        } else {
-            mScaryIm.setImageResource(R.drawable.off);
-        }
+        render(isMyServiceRunning(ServiceScaryPhone.class));
         mScaryIm.setOnClickListener(new OnClickListener() {
             @Override
             public void onClick(View v) {
                 if (isMyServiceRunning(ServiceScaryPhone.class)) {
                     stopService(new Intent(getApplicationContext(),
                             ServiceScaryPhone.class));
-                    mScaryIm.setImageResource(R.drawable.off);
+                    render(false);
                 } else {
                     if (!Settings.canDrawOverlays(MainActivity.this)) {
                         // Android 10+ only lets the app open the scary screen from the background with this permission.
@@ -58,7 +55,7 @@ public class MainActivity extends Activity {
                     }
                     startForegroundService(new Intent(getApplicationContext(),
                             ServiceScaryPhone.class));
-                    mScaryIm.setImageResource(R.drawable.on);
+                    render(true);
                     showDialog();
                 }
             }
@@ -73,6 +70,14 @@ public class MainActivity extends Activity {
                 startActivity(intent);
             }
         });
+    }
+
+    private void render(boolean on) {
+        mScaryIm.setImageResource(on ? R.drawable.on : R.drawable.off);
+        ((TextView) findViewById(R.id.statusTitle)).setText(
+                on ? R.string.status_on_title : R.string.status_off_title);
+        ((TextView) findViewById(R.id.statusHint)).setText(
+                on ? R.string.status_on_hint : R.string.status_off_hint);
     }
 
     private boolean isMyServiceRunning(Class<?> serviceClass) {

@@ -10,10 +10,12 @@
 
     <application
         android:icon="@drawable/ic_launcher"
+        android:supportsRtl="true"
         android:label="@string/app_name"
         android:theme="@style/AppTheme">
         <activity
             android:name="com.liliagame.scarewhotouchme.MainActivity"
+            android:screenOrientation="portrait"
             android:exported="false"
             android:label="@string/app_name" />
 
@@ -28,9 +30,11 @@
 
         <activity
             android:name="com.liliagame.scarewhotouchme.ActiveScreenLocker"
+            android:screenOrientation="portrait"
             android:exported="false" />
         <activity
             android:name="com.liliagame.scarewhotouchme.TutoActivity"
+            android:screenOrientation="portrait"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

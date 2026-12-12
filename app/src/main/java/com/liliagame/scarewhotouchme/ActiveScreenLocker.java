@@ -17,7 +17,7 @@ public class ActiveScreenLocker extends Activity {
     protected void onCreate(Bundle paramBundle) {
         super.onCreate(paramBundle);
         setContentView(R.layout.scary_screen);
-        findViewById(R.id.imm).setBackgroundResource(R.drawable.horror1);
+        ((ImageView) findViewById(R.id.imm)).setImageResource(R.drawable.horror1);
         getWindow().setWindowAnimations(1);
         if (playing) {
             mMediaPlayer.stop();

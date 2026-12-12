@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Phantom Prank</string>
+    <string name="tagline">Faites peur à qui touche votre téléphone</string>
+    <string name="rate_us">Noter l\'application</string>
+    <string name="toggle_description">Armer ou désarmer la blague</string>
+    <string name="status_on_title">Armé</string>
+    <string name="status_on_hint">Verrouillez votre téléphone et laissez-le à la victime.</string>
+    <string name="status_off_title">Désarmé</string>
+    <string name="status_off_hint">Touchez le fantôme pour armer la blague.</string>
+    <string name="txtrate6">Appuyez encore sur retour pour quitter</string>
+    <string name="overlayPermission">Autorisez « Affichage par-dessus d\'autres applis » pour cette application, puis touchez à nouveau le fantôme.</string>
+    <string name="afterTitle">Phantom est armé</string>
+    <string name="afterTxt">Verrouillez votre téléphone et laissez-le quelque part pour que la victime le prenne.</string>
+    <string name="notification_text">En attente du déverrouillage du téléphone. Touchez pour ouvrir.</string>
+    <string name="tuto_title">Comment ça marche</string>
+    <string name="step1">Armez la blague dans l\'application</string>
+    <string name="step2">Verrouillez votre téléphone</string>
+    <string name="step3">Posez-le quelque part</string>
+    <string name="step4">Attendez que quelqu\'un l\'ouvre</string>
+    <string name="step5">La victime a la peur de sa vie</string>
+    <string name="step6">Revenez et désarmez la blague</string>
+    <string name="privacy_btn">Politique de confidentialité</string>
+    <string name="go_to_next">Commencer</string>
+    <string name="warranty">N\'utilisez jamais cette application sur des personnes sensibles, des enfants ou des personnes âgées.</string>
+</resources>

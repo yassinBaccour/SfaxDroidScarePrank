@@ -63,8 +63,9 @@ public class ServiceScaryPhone extends Service {
                 ? new Notification.Builder(this, CHANNEL_ID)
                 : new Notification.Builder(this);
         Notification notification = builder
-                .setSmallIcon(R.drawable.ic_launcher)
+                .setSmallIcon(R.drawable.ic_stat_ghost)
                 .setContentTitle(getString(R.string.afterTitle))
+                .setContentText(getString(R.string.notification_text))
                 .setContentIntent(contentIntent)
                 .setOngoing(true)
                 .build();

@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="colorPrimary">#2c3e50</color>
-    <color name="ColorPrimaryDark">#2c3e50</color>
-    <color name="textColorPrimary">#2c3e50</color>
-    <color name="colorAccent">#CCCCCC</color>
-    <color name="primary_text">#212121</color>
-    <color name="secondary_text">#727272</color>
+    <color name="bg_dark">#0B0B0F</color>
+    <color name="surface">#16161D</color>
+    <color name="surface_stroke">#2A2A35</color>
+    <color name="blood">#C1121F</color>
+    <color name="blood_bright">#FF2E3B</color>
+    <color name="text_primary">#F0F0F5</color>
+    <color name="text_secondary">#9A9AA8</color>
+    <color name="warning">#FFB703</color>
 </resources>
